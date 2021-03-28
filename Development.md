@@ -20,7 +20,7 @@ And enter:
 
 `AdminUser.create(email: 'your_email', password: 'your_password', role: 'admin')`
 
-Than you can login as admin to **ActiveAdmin** (`/admin`)
+Then you can login as admin to **ActiveAdmin** (`/admin`)
 
 ## Import data
 
