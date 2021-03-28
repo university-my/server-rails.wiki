@@ -11,6 +11,17 @@ Reset increment of `id` (*optional*)
 - `rails runner 'Auditorium.reset_increment'`
 - `rails runner 'Record.reset_increment'`
 
+## Create admin for **ActiveAdmin**
+Launch Rails console:
+
+`rails c`
+
+And enter:
+
+`AdminUser.create(email: 'your_email', password: 'your_password', role: 'admin')`
+
+Than you can login as admin to **ActiveAdmin** (`/admin`)
+
 ## Import data
 
 ### SumDU
