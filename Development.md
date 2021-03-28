@@ -32,11 +32,51 @@ Than you can login as admin to **ActiveAdmin** (`/admin`)
 ### KHNUE
 - `rails runner 'KhnueService.import_teachers'`
 - `rails runner 'KhnueService.import_auditoriums'`
-- `rails runner 'KhnueService.import_groups'` (*Very long !!!*)
+- `rails runner 'KhnueService.import_groups'`
 
 ### KPI
 - `rails runner 'KpiService.import_groups'`
 - `rails runner 'KpiService.import_teachers'`
+
+### NUFT
+- `rails runner 'NuftService.import_groups'`
+- `rails runner 'NuftService.import_teachers'`
+
+### PNU
+- `rails runner 'PnuService.import_groups'`
+- `rails runner 'PnuService.import_teachers'`
+
+### ZNAU
+- `rails runner 'ZnauService.import_groups'`
+- `rails runner 'ZnauService.import_teachers'`
+
+### SSPU
+- `rails runner 'SspuService.import_groups'`
+- `rails runner 'SspuService.import_teachers'`
+
+### GPNU
+- `rails runner 'GpnuService.import_groups'`
+- `rails runner 'GpnuService.import_teachers'`
+
+### LNU
+- `rails runner 'LnuService.import_groups'`
+- `rails runner 'LnuService.import_teachers'`
+
+### NUWM
+- `rails runner 'NuwmService.import_groups'`
+- `rails runner 'NuwmService.import_teachers'`
+
+### UBS
+- `rails runner 'UbsService.import_groups'`
+- `rails runner 'UbsService.import_teachers'`
+
+### LDUBGD
+- `rails runner 'LdubgdService.import_groups'`
+- `rails runner 'LdubgdService.import_teachers'`
+
+### NUNG
+- `rails runner 'NungService.import_groups'`
+- `rails runner 'NungService.import_teachers'`
 
 Generate links, for old records (*optional*)
 - `Auditorium.find_each(&:save)`
