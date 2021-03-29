@@ -39,3 +39,7 @@ Restart server
 
 Other commands
 `systemctl {start|stop|restart} rails.service`
+
+## Export disciplines to JSON
+
+`rails runner -e production 'DisciplinesHelper.export_disciplines_to_json'`
