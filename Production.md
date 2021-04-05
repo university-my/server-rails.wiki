@@ -32,24 +32,24 @@ Console
 - `rails runner -e production 'KpiService.import_teachers'`
 
 ### NUFT
-rails runner -e production 'NuftService.import_groups'
-rails runner -e production 'NuftService.import_teachers'
+- `rails runner -e production 'NuftService.import_groups'`
+- `rails runner -e production 'NuftService.import_teachers'`
 
 ### PNU
-rails runner -e production 'PnuService.import_groups'
-rails runner -e production 'PnuService.import_teachers'
+- `rails runner -e production 'PnuService.import_groups'`
+- `rails runner -e production 'PnuService.import_teachers'`
 
 ### ZNAU
-rails runner -e production 'ZnauService.import_groups'
-rails runner -e production 'ZnauService.import_teachers'
+- `rails runner -e production 'ZnauService.import_groups'`
+- `rails runner -e production 'ZnauService.import_teachers'`
 
 ### SSPU
-rails runner -e production 'SspuService.import_groups'
-rails runner -e production 'SspuService.import_teachers'
+- `rails runner -e production 'SspuService.import_groups'`
+- `rails runner -e production 'SspuService.import_teachers'`
 
 ### GPNU
-rails runner -e production 'GpnuService.import_groups'
-rails runner -e production 'GpnuService.import_teachers'
+- `rails runner -e production 'GpnuService.import_groups'`
+- `rails runner -e production 'GpnuService.import_teachers'`
 
 ### LNU
 rails runner -e production 'LnuService.import_groups'
