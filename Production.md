@@ -71,6 +71,22 @@ Console
 - `rails runner -e production 'NungService.import_groups'`
 - `rails runner -e production 'NungService.import_teachers'`
 
+### NPU
+- `rails runner -e production 'NpuService.import_groups'`
+- `rails runner -e production 'NpuService.import_teachers'`
+
+### KTEPC KNUTE
+- `rails runner -e production 'KtepcKnuteService.import_groups'`
+- `rails runner -e production 'KtepcKnuteService.import_teachers'`
+
+### UGI
+- `rails runner -e production 'UgiService.import_groups'`
+- `rails runner -e production 'UgiService.import_teachers'`
+
+### KNEU
+- `rails runner -e production 'KneuService.import_groups'`
+- `rails runner -e production 'KneuService.import_teachers'`
+
 Refresh *sitemap*
 `RAILS_ENV=production rake sitemap:refresh`
 
