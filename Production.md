@@ -52,24 +52,24 @@ Console
 - `rails runner -e production 'GpnuService.import_teachers'`
 
 ### LNU
-rails runner -e production 'LnuService.import_groups'
-rails runner -e production 'LnuService.import_teachers'
+- `rails runner -e production 'LnuService.import_groups'`
+- `rails runner -e production 'LnuService.import_teachers'`
 
 ### NUWM
-rails runner -e production 'NuwmService.import_groups'
-rails runner -e production 'NuwmService.import_teachers'
+- `rails runner -e production 'NuwmService.import_groups'`
+- `rails runner -e production 'NuwmService.import_teachers'`
 
 ### UBS
-rails runner -e production 'UbsService.import_groups'
-rails runner -e production 'UbsService.import_teachers'
+- `rails runner -e production 'UbsService.import_groups'`
+- `rails runner -e production 'UbsService.import_teachers'`
 
 ### LDUBGD
-rails runner -e production 'LdubgdService.import_groups'
-rails runner -e production 'LdubgdService.import_teachers'
+- `rails runner -e production 'LdubgdService.import_groups'`
+- `rails runner -e production 'LdubgdService.import_teachers'`
 
 ### NUNG
-rails runner -e production 'NungService.import_groups'
-rails runner -e production 'NungService.import_teachers'
+- `rails runner -e production 'NungService.import_groups'`
+- `rails runner -e production 'NungService.import_teachers'`
 
 Refresh *sitemap*
 `RAILS_ENV=production rake sitemap:refresh`
