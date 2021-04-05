@@ -78,6 +78,22 @@ Then you can login as admin to **ActiveAdmin** (`/admin`)
 - `rails runner 'NungService.import_groups'`
 - `rails runner 'NungService.import_teachers'`
 
+### NPU
+- `rails runner 'NpuService.import_groups'`
+- `rails runner 'NpuService.import_teachers'`
+
+### KTEPC KNUTE
+- `rails runner 'KtepcKnuteService.import_groups'`
+- `rails runner 'KtepcKnuteService.import_teachers'`
+
+### UGI
+- `rails runner 'UgiService.import_groups'`
+- `rails runner 'UgiService.import_teachers'`
+
+### KNEU
+- `rails runner 'KneuService.import_groups'`
+- `rails runner 'KneuService.import_teachers'`
+
 Generate links, for old records (*optional*)
 - `Auditorium.find_each(&:save)`
 - `Group.find_each(&:save)`
